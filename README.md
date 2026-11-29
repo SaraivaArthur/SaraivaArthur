@@ -1,36 +1,86 @@
-
 <div align="center">
 
-```text
-$ cat profile.txt
+```bash
+```
 
-       █████╗ ██████╗ ████████╗██╗  ██╗██╗   ██╗██████╗
-      ██╔══██╗██╔══██╗╚══██╔══╝██║  ██║██║   ██║██╔══██╗
-      ███████║██████╔╝   ██║   ███████║██║   ██║██████╔╝
-      ██╔══██║██╔══██╗   ██║   ██╔══██║██║   ██║██╔══██╗
-      ██║  ██║██║  ██║   ██║   ██║  ██║╚██████╔╝██║  ██║
-      ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
+```
+ █████╗ ██████╗ ████████╗██╗  ██╗██╗   ██╗██████╗ 
+██╔══██╗██╔══██╗╚══██╔══╝██║  ██║██║   ██║██╔══██╗
+███████║██████╔╝   ██║   ███████║██║   ██║██████╔╝
+██╔══██║██╔══██╗   ██║   ██╔══██║██║   ██║██╔══██╗
+██║  ██║██║  ██║   ██║   ██║  ██║╚██████╔╝██║  ██║
+╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
 ```
 
 ### Arthur Saraiva
 
-`backend developer` • `software development`
+**Desenvolvedor Back-end** • **Engenharia de Software**
+
+<br>
+
+![Status](https://img.shields.io/badge/status-aberto%20a%20oportunidades-2ea043?style=for-the-badge)
+![Localização](https://img.shields.io/badge/📍-São%20Paulo%2C%20Brasil-0d1117?style=for-the-badge)
+![FIAP](https://img.shields.io/badge/FIAP-ADS-ED145B?style=for-the-badge)
 
 </div>
 
 ---
 
-### $ cat profile.yaml
+## $ cat sobre.md
+
+Sou **desenvolvedor back-end** apaixonado por construir sistemas robustos, bem estruturados e que resolvem problemas reais. Atualmente curso **Análise e Desenvolvimento de Sistemas na FIAP**, onde uno a base acadêmica com prática constante em projetos.
+
+Gosto de entender o problema antes de escrever a primeira linha de código: faço perguntas, busco o caminho mais simples e entrego soluções limpas, testáveis e fáceis de manter.
+
+---
+
+## $ cat stack.txt
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="64" height="64" alt="Java" />
+      <br><br><b>Java</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="64" height="64" alt="Spring Boot" />
+      <br><br><b>Spring Boot</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="64" height="64" alt="Go" />
+      <br><br><b>Go</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="64" height="64" alt="Python" />
+      <br><br><b>Python</b>
+    </td>
+    <td align="center" width="140">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="64" height="64" alt="PostgreSQL" />
+      <br><br><b>PostgreSQL</b>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## $ cat profile.yaml
 
 ```yaml
 name: Arthur Saraiva
-role: Backend Developer
-location: Brazil
+role: Desenvolvedor Back-end
+location: São Paulo, Brasil
+
+education:
+  - Análise e Desenvolvimento de Sistemas — FIAP
 
 focus:
-  - Backend Development
-  - Software Engineering
-  - Database Management
+  - Desenvolvimento Back-end
+  - Engenharia de Software
+  - Modelagem e Gerenciamento de Banco de Dados
 
 languages:
   - Java
@@ -42,63 +92,50 @@ frameworks:
 
 database:
   - PostgreSQL
-
-currently:
-  - Building projects
-  - Learning new technologies
-  - Improving backend skills
 ```
 
 ---
 
-### $ ls ./repositories
+## $ cat principios.md
 
-| Repository | Description |
-|:---|:---|
-| [CursodeJava-InstrutorArnaldoSousa](https://github.com/SaraivaArthur/CursodeJava-InstrutorArnaldoSousa) | Java development |
-| [projetos-go](https://github.com/SaraivaArthur/projetos-go) | Golang projects |
-| [curso-python-luiz-otavio](https://github.com/SaraivaArthur/curso-python-luiz-otavio) | Python development |
-| [curso-postgresql-reginaldo-cesar](https://github.com/SaraivaArthur/curso-postgresql-reginaldo-cesar) | PostgreSQL and databases |
-
----
-
-### $ cat technologies.txt
-
-<p>
-  <img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-0d1117?style=for-the-badge&logo=springboot&logoColor=6DB33F"/>
-  <img src="https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8"/>
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
-</p>
+| | Princípio | Como eu aplico |
+|---|---|---|
+| 🚀 | **Proatividade** | Antecipo problemas, proponho melhorias e não espero a tarefa chegar pronta para agir. |
+| 🧩 | **Foco em soluções** | Diante de um obstáculo, busco alternativas e levo caminhos possíveis, não apenas o problema. |
+| 🧠 | **Aprendizado contínuo** | Estudo novas tecnologias e boas práticas e aplico o que aprendo em projetos reais. |
+| 🧼 | **Código limpo** | Priorizo legibilidade, organização e manutenibilidade para que o time evolua o projeto com facilidade. |
+| 🤝 | **Trabalho em equipe** | Comunico com clareza, aceito feedback e colaboro para que o resultado coletivo seja melhor. |
+| 🎯 | **Visão de negócio** | Penso além do código: busco entregar valor e resolver a dor de quem vai usar o sistema. |
 
 ---
 
-### $ ./github-stats.sh
+## $ cat metricas.txt
 
 <div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=SaraivaArthur&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9"/>
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaraivaArthur&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SaraivaArthur&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Estatísticas do GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaraivaArthur&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Linguagens mais usadas" />
 
 </div>
 
 ---
 
-### $ ./connect.sh
+## $ cat contato.txt
 
-<p>
-  <a href="https://www.linkedin.com/in/saraivaarthur/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2"/>
-  </a>
-  <a href="https://github.com/SaraivaArthur">
-    <img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-</p>
+<div align="center">
 
-```bash
-$ echo "Building, learning and improving."
+<a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:SEU-EMAIL@exemplo.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://github.com/SaraivaArthur" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
-Building, learning and improving.
-```
+<br><br>
+
+<sub>💬 Vamos conversar sobre tecnologia, projetos e oportunidades!</sub>
+
+</div>
